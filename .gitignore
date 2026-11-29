@@ -1,0 +1,16 @@
+# Xcode / XcodeGen
+*.xcodeproj
+*.xcworkspace
+build/
+DerivedData/
+Payload/
+*.ipa
+*.dSYM.zip
+
+# Usuario / macOS
+.DS_Store
+xcuserdata/
+*.xcuserstate
+
+# CI
+.artifacts/
